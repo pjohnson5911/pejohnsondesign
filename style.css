@@ -249,19 +249,11 @@ section > h2 {
   margin: 0;
   font-size: 1rem;
   font-weight: 500;
-  color: var(--muted);
+  color: #ffffff;
   text-transform: lowercase;
 }
 
-section > h2::before {
-  content: "";
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: var(--accent);
-  margin-right: 10px;
-}
+
 
 /* Section items */
 .item {
@@ -317,11 +309,11 @@ ul.b li::marker {
   color: var(--accent);
 }
 
-/* Skills section */
+/* Skill category headings */
 .skills h4 {
   margin: 0 0 10px;
   font-size: 0.85rem;
-  color: var(--muted);
+  color: #b6b1e9;
   font-weight: 500;
   text-transform: lowercase;
 }
