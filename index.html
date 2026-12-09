@@ -1,48 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Peyton Johnson's Portfolio Website</title>
-  <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peyton Johnson's Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
 
-</head>
-<nav class="navbar">
-  <a href="index.html" class="logo">PJ</a>
+  <body>
 
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="#work.html">Work</a>
-    <a href="#about.html">About</a>
-    <a href="resume.html">Resume</a>
-    <a href="#contact.html">Contact</a>
-  </div>
-</nav>
-<body>
+    <!-- Navigation bar -->
+    <nav class="navbar">
+      <a href="index.html" class="logo">PJ</a>
 
-  <h1 class = "name-intro">
-    Hi, I'm...
-  </h1> 
+      <ul class="nav-links">
+        <li>
+          <a class="on" href="index.html">Home</a>
+        </li>
 
-<h2 class="headline">
-  a
-  <span class="text-slider">
-    <span class="text-track">
-      <span>digital experience creator.</span>
-      <span>visual identity maker.</span>
-      <span>thoughtful designer.</span>
-      <span>digital experience creator.</span>
-    </span>
-  </span>
-</h2>
+        <li class="dropdown">
+          <a href="work.html">
+            Work <span class="dropdown-arrow">▾</span>
+          </a>
 
-<h1 class = "name-intro2">
-  Peyton Johnson
-</h1> 
+          <ul class="dropdown-menu">
+            <li>
+              <a href="media.html">Media</a>
+            </li>
+          </ul>
+        </li>
 
+        <li>
+          <a href="about.html">About</a>
+        </li>
 
+        <li>
+          <a href="resume.html">Resume</a>
+        </li>
 
+        <li>
+          <a href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </nav>
 
-</body>
+    <!-- Homepage introduction -->
+    <h1 class="name-intro">
+      Hi, I'm...
+    </h1>
+
+    <!-- Animated headline -->
+    <h2 class="headline">
+      a
+      <span class="text-slider">
+        <span class="text-track">
+          <span>digital experience creator.</span>
+          <span>visual identity maker.</span>
+          <span>thoughtful designer.</span>
+          <span>digital experience creator.</span>
+        </span>
+      </span>
+    </h2>
+
+    <!-- Name -->
+    <h1 class="name-intro2">
+      Peyton Johnson
+    </h1>
+
+  </body>
 </html>
-

@@ -49,6 +49,7 @@ nav {
   border-bottom: 1px solid var(--line);
 }
 
+/* Safe area background */
 body::before {
   content: "";
   position: fixed;
@@ -71,28 +72,85 @@ body::before {
 }
 
 /* Navigation links */
-.nav-links,
-nav ul {
+.nav-links {
   display: flex;
+  align-items: center;
   gap: clamp(14px, 3vw, 36px);
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.nav-links a,
-nav ul a {
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
   color: #e0e0e0;
   text-decoration: none;
   font-size: 1rem;
   transition: color 0.2s ease;
 }
 
-/* Hover effect */
+/* Hover and active page effects */
 .nav-links a:hover,
-nav ul a:hover,
-nav ul a.on {
+.nav-links a.on {
   color: var(--accent);
+}
+
+/* Navigation dropdown */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown arrow */
+.dropdown-arrow {
+  font-size: 0.75rem;
+  margin-left: 3px;
+  color: var(--accent);
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 140px;
+  margin: 0;
+  padding: 8px 0;
+  background-color: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  list-style: none;
+  z-index: 20;
+}
+
+/* Dropdown menu items */
+.dropdown-menu li {
+  display: block;
+  width: 100%;
+}
+
+/* Dropdown menu links */
+.dropdown-menu a {
+  display: block;
+  padding: 10px 18px;
+  color: var(--fg);
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+/* Dropdown hover effect */
+.dropdown-menu a:hover {
+  background-color: var(--chip);
+  color: var(--accent);
+}
+
+/* Display dropdown on hover or keyboard focus */
+.dropdown:hover > .dropdown-menu,
+.dropdown:focus-within > .dropdown-menu {
+  display: block;
 }
 
 /* Page layout */
@@ -235,6 +293,21 @@ h1 em {
   color: var(--bg);
 }
 
+/* Resume download button */
+.contact a.download-btn {
+  background-color: var(--accent);
+  color: var(--bg);
+  border: 1px solid var(--accent);
+  font-weight: 600;
+}
+
+/* Resume download button hover effect */
+.contact a.download-btn:hover {
+  background-color: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 /* Content sections */
 section {
   display: grid;
@@ -244,7 +317,7 @@ section {
   border-top: 1px solid var(--line);
 }
 
-/* Section headings */
+/* Default section headings */
 section > h2 {
   margin: 0;
   font-size: 1rem;
@@ -253,7 +326,50 @@ section > h2 {
   text-transform: lowercase;
 }
 
+/* Education section colors */
+#education > h2 {
+  color: #ffffff;
+}
 
+#education h3 {
+  color: #ffffff;
+}
+
+/* Work experience section colors */
+#experience > h2 {
+  color: #ff9b85;
+}
+
+#experience h3 {
+  color: #ff9b85;
+}
+
+/* Leadership section colors */
+#leadership > h2 {
+  color: #ff9b85;
+}
+
+#leadership h3 {
+  color: #ff9b85;
+}
+
+/* Research publications section colors */
+#research > h2 {
+  color: #c2e9d3;
+}
+
+#research a {
+  color: #c2e9d3;
+}
+
+/* Skills section colors */
+#skills > h2 {
+  color: #b6b1e9;
+}
+
+#skills h4 {
+  color: #b6b1e9;
+}
 
 /* Section items */
 .item {
@@ -305,8 +421,34 @@ ul.b li {
   margin-bottom: 8px;
 }
 
+/* Default bullet color */
 ul.b li::marker {
   color: var(--accent);
+}
+
+/* Education bullet points */
+#education li::marker {
+  color: #ffffff;
+}
+
+/* Work experience bullet points */
+#experience li::marker {
+  color: #ff9b85;
+}
+
+/* Leadership bullet points */
+#leadership li::marker {
+  color: #ff9b85;
+}
+
+/* Research bullet points */
+#research li::marker {
+  color: #c2e9d3;
+}
+
+/* Skills bullet points */
+#skills li::marker {
+  color: #b6b1e9;
 }
 
 /* Skill category headings */
@@ -362,8 +504,21 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .nav-links li:first-child,
-  nav ul li:first-child {
-    display: none;
+  .navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+
+  .dropdown-menu {
+    min-width: 120px;
   }
 }
