@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peyton Johnson's Portfolio Website</title>
+    <title>Peyton Johnson Portfolio</title>
     <link rel="stylesheet" href="style.css">
   </head>
 
-  <body>
+  <body class="homepage">
 
     <!-- Navigation bar -->
     <nav class="navbar">
@@ -44,28 +44,215 @@
       </ul>
     </nav>
 
-    <!-- Homepage introduction -->
-    <h1 class="name-intro">
-      Hi, I'm...
-    </h1>
+    <main class="home-main">
 
-    <!-- Animated headline -->
-    <h2 class="headline">
-      a
-      <span class="text-slider">
-        <span class="text-track">
-          <span>digital experience creator.</span>
-          <span>visual identity maker.</span>
-          <span>thoughtful designer.</span>
-          <span>digital experience creator.</span>
-        </span>
-      </span>
-    </h2>
+      <!-- Landing page -->
+      <section class="hero">
 
-    <!-- Name -->
-    <h1 class="name-intro2">
-      Peyton Johnson
-    </h1>
+        <!-- <p class="name-intro">
+          Hey, nice to meet you!
+        </p> -->
+
+        <h1 class="name-intro2">
+          I'm Peyton<br>
+          Johnson<span class="name-comma">,</span>
+        </h1>
+
+        <!-- Original scrolling text -->
+        <h2 class="headline">
+          a
+          <span class="text-slider">
+            <span class="text-track">
+              <span>digital experience creator.</span>
+              <span>visual identity maker.</span>
+              <span>thoughtful designer.</span>
+              <span>digital experience creator.</span>
+            </span>
+          </span>
+        </h2>
+
+        <p class="hero-description">
+          A curious creative who loves making things look good,
+          feel right, and work better. Somewhere between a
+          designer, a problem solver, and a perpetual work
+          in progress.
+        </p>
+
+        <!-- Buttons -->
+        <div class="hero-buttons">
+          <a class="primary-btn" href="work.html">
+            Explore my work →
+          </a>
+
+          <a class="secondary-btn" href="resume.html">
+            View resume
+          </a>
+        </div>
+
+        <!-- Decorative elements -->
+        <!-- <button class="smiley-sticker" type="button"
+          aria-label="Change sticker design">
+          ☺
+        </button> -->
+
+        <!-- Headshot photo -->
+        <div class="hero-headshot">
+          <img
+             src="images/headshot.png"
+             alt="Headshot of Peyton Johnson">
+        </div>
+
+        <!-- <div class="floating-star" aria-hidden="true">
+          :D
+        </div> -->
+
+        <!-- <p class="handwritten-note">
+          Always making something ✎
+        </p> -->
+
+      </section>
+
+      <!-- Animated banner -->
+      <div class="creative-banner" aria-hidden="true">
+        <div class="banner-track">
+
+          <span>
+            Designing ✳
+            Thinking ✳
+            Thinking some more ✳
+            And more designing ✳
+          </span>
+
+          <span>
+            Designing ✳
+            Thinking ✳
+            Thinking some more ✳
+            And more designing ✳
+          </span>
+
+          <!-- <span>
+            DESIGN WITH PURPOSE ✳
+            STAY CURIOUS ✳
+            MAKE COOL STUFF ✳
+            KEEP CREATING ✳
+          </span>
+
+          <span>
+            DESIGN WITH PURPOSE ✳
+            STAY CURIOUS ✳
+            MAKE COOL STUFF ✳
+            KEEP CREATING ✳
+          </span> -->
+
+        </div>
+      </div>
+
+      <!-- Skills section -->
+      <section class="home-skills">
+
+        <!-- <p class="section-label">
+          01 / MY CREATIVE TOOLBOX
+        </p> -->
+
+        <h2 class="home-section-title">
+          A little bit of everything<span>.</span>
+        </h2>
+
+        <!-- <p class="section-description">
+          Different mediums, same curiosity.
+        </p> -->
+
+        <div class="skill-grid">
+
+          <!-- UI/UX Design -->
+          <article class="skill-card ux-card">
+
+            <span class="skill-symbol" aria-hidden="true">
+              ◎
+            </span>
+
+            <h3>Digital experiences</h3>
+
+            <p>
+              Making digital spaces more intuitive,
+              accessible, and human.
+            </p>
+
+            <ul>
+              <li>User Research</li>
+              <li>Wireframing</li>
+              <li>Prototyping</li>
+              <li>Usability Testing</li>
+              <li>Accessible Design</li>
+            </ul>
+
+          </article>
+
+          <!-- Visual Design -->
+          <article class="skill-card visual-card">
+
+            <span class="skill-symbol" aria-hidden="true">
+              ✳
+            </span>
+
+            <h3>Visual identities</h3>
+
+            <p>
+              Giving ideas a personality through color,
+              typography, and visual storytelling.
+            </p>
+
+            <ul>
+              <li>Branding</li>
+              <li>Typography</li>
+              <li>Graphic Design</li>
+              <li>Visual Identity</li>
+              <li>Design Systems</li>
+            </ul>
+
+          </article>
+
+          <!-- Digital Media -->
+          <article class="skill-card media-card">
+
+            <span class="skill-symbol" aria-hidden="true">
+              ✦
+            </span>
+
+            <h3>Creative media</h3>
+
+            <p>
+              Exploring different ways to communicate,
+              create, and capture ideas.
+            </p>
+
+            <ul>
+              <li>Photography</li>
+              <li>Video Editing</li>
+              <li>Web Design</li>
+              <li>Content Creation</li>
+              <li>Visual Communication</li>
+            </ul>
+
+          </article>
+
+        </div>
+
+        <a class="skills-link" href="resume.html#skills">
+          More things I can do →
+        </a>
+
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="home-footer">
+      <span>© Peyton Johnson</span>
+      <span>And other such details I'll add later</span>
+    </footer>
+
+    <script src="script.js"></script>
 
   </body>
 </html>

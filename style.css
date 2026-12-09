@@ -522,3 +522,734 @@ footer {
     min-width: 120px;
   }
 }
+
+/* ========================================
+   HOMEPAGE LAYOUT
+   ======================================== */
+
+.homepage .home-main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: clamp(24px, 9vw, 150px);
+  padding-right: clamp(24px, 9vw, 150px);
+}
+
+/* Landing section */
+.homepage .hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+  min-height: 80vh;
+  padding: 80px 0;
+  border-top: none;
+  isolation: isolate;
+}
+
+/* Introduction */
+.homepage .name-intro {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+/* Name typography */
+.homepage .name-intro2 {
+  font-size: clamp(3.5rem, 8vw, 8rem);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+  color: var(--fg);
+  margin: 0 0 24px;
+}
+
+.homepage .name-comma {
+  color: var(--accent);
+}
+
+
+/* ========================================
+   ANIMATED HEADLINE
+   ======================================== */
+
+.homepage .headline {
+  font-size: clamp(1rem, 3.6vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.homepage .text-slider {
+  display: inline-block;
+  height: 1.2em;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.homepage .text-track {
+  display: flex;
+  flex-direction: column;
+  animation: homeSlide 7s infinite;
+}
+
+.homepage .text-track span {
+  display: block;
+  flex-shrink: 0;
+  height: 1.2em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Scrolling text animation */
+@keyframes homeSlide {
+  0%, 25% {
+    transform: translateY(0);
+  }
+
+  33.33%, 58.33% {
+    transform: translateY(-25%);
+  }
+
+  66.66%, 91.66% {
+    transform: translateY(-50%);
+  }
+
+  100% {
+    transform: translateY(-75%);
+  }
+}
+
+/* Scrolling phrase colors */
+.homepage .text-track span:nth-child(3n + 1) {
+  color: #c2e9d3;
+}
+
+.homepage .text-track span:nth-child(3n + 2) {
+  color: #b6b1e9;
+}
+
+.homepage .text-track span:nth-child(3n) {
+  color: #ff9b85;
+}
+
+/* Introduction paragraph */
+.homepage .hero-description {
+  max-width: 600px;
+  margin: 28px 0;
+  color: #c5c5c5;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   HOMEPAGE BUTTONS
+   ======================================== */
+
+.homepage .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.homepage .hero-buttons a {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: transform 0.25s ease,
+              background-color 0.25s ease,
+              color 0.25s ease;
+}
+
+/* Primary button */
+.homepage .primary-btn {
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.homepage .primary-btn:hover {
+  background-color: #c2e9d3;
+  border-color: #c2e9d3;
+  color: var(--bg);
+}
+
+/* Secondary button */
+.homepage .secondary-btn {
+  background-color: transparent;
+  border: 1px solid var(--fg);
+  color: var(--fg);
+}
+
+.homepage .secondary-btn:hover {
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+/* Playful button animation */
+.homepage .hero-buttons a:hover {
+  transform: rotate(-3deg) scale(1.05);
+}
+
+/* Handwritten-style note */
+/* .homepage .handwritten-note {
+  display: inline-block;
+  margin-top: 40px;
+  padding-bottom: 5px;
+  color: #c2e9d3;
+  font-size: 0.9rem;
+  font-style: italic;
+  border-bottom: 1px dashed #c2e9d3;
+  transform: rotate(-4deg);
+} */
+
+
+/* ========================================
+   FLOATING DECORATIONS
+   ======================================== */
+
+/* Interactive smiley sticker */
+.homepage .smiley-sticker {
+  position: absolute;
+  top: 10%;
+  right: 5%;
+  width: clamp(70px, 10vw, 130px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background-color: #ff9b85;
+  color: var(--bg);
+  border: none;
+  border-radius: 50%;
+  font-size: clamp(3rem, 6vw, 6rem);
+  font-family: inherit;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 6px 6px 0 #00000040;
+  animation: stickerFloat 4s ease-in-out infinite;
+  transition: background-color 0.3s ease;
+}
+
+.homepage .smiley-sticker:hover {
+  background-color: #c2e9d3;
+}
+
+/* Floating animation */
+@keyframes stickerFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(10deg);
+  }
+
+  50% {
+    transform: translateY(-15px) rotate(-10deg);
+  }
+}
+
+/* Rotating star */
+.homepage .floating-star {
+  position: absolute;
+  right: 0;
+  bottom: 5%;
+  font-size: clamp(5rem, 12vw, 11rem);
+  line-height: 1;
+  color: #b6b1e9;
+  animation: starSpin 20s linear infinite;
+  transition: color 0.3s ease;
+}
+
+.homepage .floating-star:hover {
+  color: #ff9b85;
+  animation-duration: 2s;
+}
+
+@keyframes starSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ========================================
+   SCROLLING BANNER
+   ======================================== */
+
+/* Full-width scrolling banner */
+.homepage .creative-banner {
+  position: relative;
+  left: 50%;
+  width: calc(100vw + 40px);
+  overflow: hidden;
+  background-color: #c2e9d3;
+  color: var(--bg);
+  padding: 16px 0;
+  margin: 24px 0 64px;
+  transform: translateX(-50%) rotate(-2deg);
+}
+
+.homepage .banner-track {
+  display: flex;
+  width: max-content;
+  animation: bannerScroll 25s linear infinite;
+}
+
+.homepage .banner-track span {
+  display: block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding-right: 40px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  word-spacing: 0.3em;
+}
+
+.homepage .creative-banner:hover .banner-track {
+  animation-play-state: paused;
+}
+
+@keyframes bannerScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* ========================================
+   HOMEPAGE SKILLS SECTION
+   ======================================== */
+
+.homepage .home-skills {
+  display: block;
+  padding: 40px 0 80px;
+  border-top: none;
+}
+
+.homepage .section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.homepage .home-section-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--fg);
+  text-transform: none;
+  margin: 0 0 16px;
+}
+
+.homepage .home-section-title span {
+  color: #ff9b85;
+}
+
+.homepage .section-description {
+  font-size: 1rem;
+  color: var(--muted);
+  margin: 0 0 36px;
+}
+
+/* Skills grid */
+.homepage .skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* Individual skill cards */
+.homepage .skill-card {
+  position: relative;
+  overflow: hidden;
+  background-color: #252525;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 32px;
+  transition: transform 0.3s ease,
+              background-color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+/* Individual card colors */
+.homepage .ux-card {
+  --card-accent: #c2e9d3;
+}
+
+.homepage .visual-card {
+  --card-accent: #b6b1e9;
+}
+
+.homepage .media-card {
+  --card-accent: #ff9b85;
+}
+
+/* Graphic symbols */
+.homepage .skill-symbol {
+  display: block;
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--card-accent);
+  margin-bottom: 28px;
+  transition: transform 0.4s ease,
+              color 0.3s ease;
+}
+
+/* Card headings */
+.homepage .skill-card h3 {
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-weight: 600;
+  color: var(--card-accent);
+  margin: 0 0 16px;
+}
+
+/* Card descriptions */
+.homepage .skill-card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+/* Skill lists */
+.homepage .skill-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.homepage .skill-card li {
+  font-size: 0.9rem;
+  color: #dddddd;
+  margin-bottom: 12px;
+}
+
+/* Card hover effects */
+.homepage .skill-card:hover {
+  background-color: var(--card-accent);
+  border-color: var(--card-accent);
+  transform: translateY(-8px) rotate(-2deg);
+}
+
+.homepage .visual-card:hover {
+  transform: translateY(-8px) rotate(2deg);
+}
+
+.homepage .skill-card:hover h3,
+.homepage .skill-card:hover p,
+.homepage .skill-card:hover li,
+.homepage .skill-card:hover .skill-symbol {
+  color: var(--bg);
+}
+
+.homepage .skill-card:hover .skill-symbol {
+  transform: rotate(20deg) scale(1.1);
+}
+
+/* Link to resume skills */
+.homepage .skills-link {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.homepage .skills-link:hover {
+  text-decoration: underline;
+}
+
+
+/* ========================================
+   STICKER PARTICLE ANIMATION
+   ======================================== */
+
+.homepage .sticker-particle {
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+  font-size: 1.5rem;
+  animation: particleBurst 0.8s ease-out forwards;
+}
+
+@keyframes particleBurst {
+  from {
+    transform: translate(0, 0) rotate(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translate(var(--x), var(--y))
+               rotate(180deg);
+    opacity: 0;
+  }
+}
+
+
+/* ========================================
+   HOMEPAGE FOOTER
+   ======================================== */
+
+.homepage .home-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 1440px;
+  padding: 30px clamp(24px, 9vw, 150px);
+}
+
+
+/* ========================================
+   RESPONSIVE HOMEPAGE
+   ======================================== */
+
+@media (max-width: 900px) {
+  .homepage .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .homepage .floating-star {
+    display: none;
+  }
+
+  .homepage .smiley-sticker {
+    top: 20px;
+    right: 0;
+    width: 65px;
+    font-size: 2.5rem;
+  }
+
+  .homepage .hero {
+    padding-top: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  .homepage .home-main {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .homepage .hero {
+    min-height: auto;
+    padding: 100px 0 48px;
+  }
+
+  .homepage .name-intro2 {
+    font-size: clamp(2.8rem, 12vw, 4.5rem);
+  }
+
+  .homepage .headline {
+    font-size: clamp(0.75rem, 3.8vw, 1.5rem);
+  }
+
+  .homepage .smiley-sticker {
+    width: 55px;
+    font-size: 2rem;
+  }
+
+  .homepage .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homepage .skill-card {
+    padding: 24px;
+  }
+
+  .homepage .creative-banner {
+    margin-bottom: 24px;
+  }
+
+  .homepage .banner-track span {
+    font-size: 0.8rem;
+  }
+}
+
+/* Reduced-motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .homepage .text-track,
+  .homepage .smiley-sticker,
+  .homepage .floating-star,
+  .homepage .banner-track,
+  .homepage .sticker-particle {
+    animation: none;
+  }
+
+  .homepage .sticker-particle {
+    display: none;
+  }
+
+  .homepage .skill-card,
+  .homepage .skill-symbol,
+  .homepage .hero-buttons a {
+    transition: none;
+  }
+
+  .homepage .skill-card:hover,
+  .homepage .skill-card:hover .skill-symbol,
+  .homepage .hero-buttons a:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   HOMEPAGE HEADSHOT
+   ======================================== */
+
+/* Create space for the headshot */
+.homepage .hero {
+  padding-right: 38%;
+}
+
+/* Headshot container */
+.homepage .hero-headshot {
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  width: 30%;
+  max-width: 400px;
+  aspect-ratio: 3 / 4;
+  transform: translateY(-50%);
+  border-radius: 30px 100px 30px 100px;
+  background-color: #b6b1e9;
+  box-shadow: 10px 10px 0 #b6b1e9;
+  animation: headshotFloat 6s ease-in-out infinite;
+}
+
+/* headshot image */
+.homepage .hero-headshot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: inherit;
+  transition: transform 0.4s ease;
+}
+
+/* Playful headshot hover effect */
+.homepage .hero-headshot:hover img {
+  transform: rotate(-3deg);
+}
+
+/* Gentle floating animation */
+@keyframes headshotFloat {
+  0%, 100% {
+    transform: translateY(-50%);
+  }
+
+  50% {
+    transform: translateY(calc(-50% - 12px));
+  }
+}
+
+/* Reposition the rotating star */
+.homepage .floating-star {
+  right: 0;
+  bottom: 3%;
+  font-size: clamp(3rem, 7vw, 6rem);
+  color: #ff9b85;
+  pointer-events: none;
+}
+
+/* Keep the scrolling headline within its column */
+.homepage .headline {
+  font-size: clamp(1rem, 2.7vw, 2.8rem);
+}
+
+
+
+
+
+.homepage .hero {
+  padding-right: 41%;
+}
+
+.homepage .hero-headshot {
+  width: 33%;
+  max-width: 440px;
+  border-radius: 30px 100px 30px 100px;
+  background-color: #ff9b85;
+  box-shadow: 10px 10px 0 #ff9b85;
+}
+
+@media (max-width: 1000px) {
+  .homepage .hero {
+    padding-right: 0;
+  }
+
+  .homepage .hero-headshot {
+    width: 70%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .homepage .hero-headshot {
+    width: 85%;
+    max-width: 280px;
+  }
+}
+
+
+
+/* Tablet and mobile headshot layout */
+@media (max-width: 1000px) {
+  .homepage .hero {
+    padding-right: 0;
+  }
+
+  .homepage .hero-headshot {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 70%;
+    max-width: 320px;
+    margin: 48px auto 20px;
+    transform: none;
+    animation: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .homepage .hero-headshot {
+    width: 85%;
+    max-width: 280px;
+  }
+
+  .homepage .headline {
+    font-size: clamp(0.75rem, 3.8vw, 1.5rem);
+  }
+}
+
+/* Reduced-motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .homepage .hero-headshot {
+    animation: none;
+  }
+
+  .homepage .hero-headshot img {
+    transition: none;
+  }
+
+  .homepage .hero-headshot:hover img {
+    transform: none;
+  }
+}
