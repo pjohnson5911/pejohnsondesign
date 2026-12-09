@@ -1360,8 +1360,8 @@ footer {
   padding: 0;
   border: none;
   border-radius: 15px 45px 15px 45px;
-  background-color: #ff9b85;
-  box-shadow: 5px 5px 0 #b6b1e9;
+  background-color: #1e1e1e;
+  box-shadow: 5px 5px 0 #ff9b85;
   cursor: pointer;
   animation: guideFloat 4s ease-in-out infinite;
 }
@@ -1546,9 +1546,9 @@ footer {
 .homepage .portrait-shape {
   position: absolute;
   inset: 15% 0 0;
-  background-color: #ff9b85;
+  background-color: #1e1e1e;
   border-radius: 30px 100px 30px 100px;
-  box-shadow: 10px 10px 0 #b6b1e9;
+  box-shadow: 10px 10px 0 #ff9b85;
   z-index: 0;
 }
 

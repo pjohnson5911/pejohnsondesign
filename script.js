@@ -27,7 +27,7 @@ const tourSteps = [
   {
     "text": "Oh hey! I'm Peyton. Want a tour of my Portfolio?",
     "button": "Let's go ↓",
-    "target": "#home-skills"
+    "target": "null"
   },
   {
     "text": "Welcome to my creative toolbox! I love exploring the intersection of design, research, and technology.",
@@ -41,7 +41,7 @@ const tourSteps = [
   },
   {
     "text": "Curious about my experience? Take a look at my resume!",
-    "button": "Explore my resume ↗",
+    "button": "Explore my resume →",
     "target": null,
     "link": "resume.html"
   },
