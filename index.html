@@ -6,6 +6,8 @@
     <title>Peyton Johnson Portfolio</title>
     <link rel="stylesheet" href="style.css">
   </head>
+  <script src="auth.js"></script> 
+  <!-- IMPORTANT -->
 
   <body class="homepage">
 
@@ -420,6 +422,124 @@
 </main>
 
     <script src="script.js"></script>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>Peyton Johnson — Private Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="password-page">
+
+  <!-- Logo -->
+  <div class="password-nav">
+    <span class="logo">PJ</span>
+    <span>PRIVATE PORTFOLIO</span>
+  </div>
+
+  <!-- Password landing page -->
+  <main class="password-main">
+
+    <div class="password-content">
+
+      <h1>
+        Well, hello there<span>.</span>
+      </h1>
+
+      <h2>
+        Curiosity looks good on you.
+      </h2>
+
+      <p>
+        My little corner of the internet is currently
+        password protected. Enter the password to
+        come on in!
+      </p>
+
+      <!-- Password form -->
+      <form id="password-form">
+
+        <label for="password-input">
+          Portfolio password
+        </label>
+
+        <div class="password-field">
+
+          <input
+            type="password"
+            id="password-input"
+            placeholder="Enter password"
+            required
+            autofocus
+          >
+
+          <button
+            type="button"
+            id="toggle-password"
+            aria-label="Show password"
+          >
+            Show
+          </button>
+
+        </div>
+
+        <button
+          type="submit"
+          class="unlock-button"
+        >
+          Come on in →
+        </button>
+
+        <p id="password-error" role="status"></p>
+
+      </form>
+
+      <a
+        class="password-contact"
+        href="mailto:pejohnsondesign@gmail.com"
+      >
+        Need the password? Get in touch ↗
+      </a>
+
+    </div>
+
+    <!-- Transparent headshot -->
+    <div class="password-portrait">
+
+      <div class="password-shape"></div>
+
+      <img
+        src="images/headshot.png"
+        alt="Portrait of Peyton Johnson"
+      >
+
+      <span class="password-star">✳</span>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © Peyton Johnson
+  </footer>
+
+  <script src="auth.js"></script>
+
+</body>
+</html>
 
   </body>
 </html>
