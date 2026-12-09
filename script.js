@@ -40,16 +40,30 @@ const tourSteps = [
     "target": "#home-skills"
   },
   {
+  text: "Enough about what I can do. Let me show you some of the things I've actually made!",
+  button: "Show me your work ↓",
+  target: null
+},
+
+{
+  text: "Here's a little preview of my creative work. You can click on any of these projects to explore more!",
+  button: "Keep exploring ↓",
+  target: "#home-gallery"
+},
+  {
     "text": "Curious about my experience? Take a look at my resume!",
     "button": "Explore my resume →",
     "target": null,
     "link": "resume.html"
   },
+  
   {
     "text": "Thanks for hanging out with me!",
     "button": "See you around!",
     "target": null
   }
+
+  
 ];
 
 
