@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Repose — Peyton Johnson</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="repose.css">
+  </head>
+  <body class="case-study repose">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">PJ</a>
+      <ul class="nav-links">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li class="dropdown">
+          <a class="on" href="work.html">Work <span class="dropdown-arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="media.html">Media</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="about.html">About</a>
+        </li>
+        <li>
+          <a href="resume.html">Resume</a>
+        </li>
+        <li>
+          <a href="contact.html">Contact</a>
+        </li>
+      </ul>
+      <div class="rp-progress" aria-hidden="true">
+        <div id="rp-fill">
+        </div>
+      </div>
+    </nav>
+    <main class="rp-main">
+      <a href="work.html" class="rp-back">← Back to all work</a>
+      <header class="rp-hero">
+        <p class="rp-label">01 / TYPOGRAPHY &amp; SYSTEMS DESIGN</p>
+        <h1>Repose<span>.</span></h1>
+        <h2>A little method to the madness.</h2>
+        <p>An exploration of conditional logic, rigid constraints, and expressive typography.</p>
+        <div class="rp-word" aria-label="Repose">
+          <img src="images/project1/R.png" alt="" loading="lazy">
+          <img src="images/project1/E.png" alt="" loading="lazy">
+          <img src="images/project1/P.png" alt="" loading="lazy">
+          <img src="images/project1/O.png" alt="" loading="lazy">
+          <img src="images/project1/S.png" alt="" loading="lazy">
+          <img src="images/project1/E.png" alt="" loading="lazy">
+        </div>
+      </header>
+      <dl class="rp-details">
+        <div>
+          <dt>Role</dt>
+          <dd>Typeface designer</dd>
+        </div>
+        <div>
+          <dt>Base typeface</dt>
+          <dd>Baskerville Regular</dd>
+        </div>
+        <div>
+          <dt>Disciplines</dt>
+          <dd>Typography · Graphic Design · Systems Thinking</dd>
+        </div>
+        <div>
+          <dt>Deliverables</dt>
+          <dd>Alphabet · Rule system · Poster</dd>
+        </div>
+      </dl>
+      <div class="rp-stats">
+        <div>
+          <strong>26</strong>Letterforms
+        </div>
+        <div>
+          <strong>8</strong>Primary rules
+        </div>
+        <!-- <div>
+          <strong>3</strong>Alternative directions
+        </div> -->
+        <div>
+          <strong>1</strong>Unified system
+        </div>
+      </div>
+      <nav class="rp-contents" aria-label="Case study contents">
+        <a href="#overview">Overview</a>
+        <a href="#exploration">Exploration</a>
+        <a href="#system">Rule system</a>
+        <a href="#application">Application</a>
+        <a href="#alphabet">Alphabet</a>
+        <a href="#outcome">Outcome</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+      <section class="rp-section" id="overview">
+        <p class="rp-label">OVERVIEW</p>
+        <h2>Designing within constraints<span>.</span></h2>
+        <p>Repose explores how a rigid set of conditional rules can produce an expressive visual language. Starting with Baskerville Regular, I developed a system of transformations that responds to the anatomy of each letter rather than treating every character as an isolated illustration.</p>
+        <div class="rp-callout">
+          How can a strict system produce organic, expressive letterforms?
+        </div>
+        <figure>
+          <img src="images/project1/baskerville.png" alt="Original uppercase Baskerville alphabet" loading="lazy">
+          <figcaption>Starting point: Baskerville Regular.</figcaption>
+        </figure>
+      </section>
+      <section class="rp-section" id="exploration">
+        <p class="rp-label">EXPLORATION</p>
+        <h2>Finding a visual direction<span>.</span></h2>
+        <p>Before arriving at Repose, I explored various alternative approaches, starting over again and again and until I found something I was happy with. These studies show different ways to introduce recurring motifs into an existing alphabet, from ornamental spirals and stars to geometric interruptions and calligraphic strokes.</p>
+        <div class="rp-grid">
+          <figure>
+            <img src="images/project1/ornamental.png" alt="Ornamental exploration: stars and spirals" loading="lazy">
+            <!-- <figcaption>Ornamental exploration: stars and spirals</figcaption> -->
+          </figure>
+          <figure>
+            <img src="images/project1/geometric.png" alt="Geometric exploration: blocks and stripes" loading="lazy">
+            <!-- <figcaption>Geometric exploration: blocks and stripes</figcaption> -->
+          </figure>
+          <figure>
+            <img src="images/project1/calligraphic.png" alt="Calligraphic exploration: sweeping strokes and stripes" loading="lazy">
+            <!-- <figcaption>Calligraphic exploration: sweeping strokes and stripes</figcaption> -->
+          </figure>
+        </div>
+        <!-- <p>The final direction retains the expressive qualities of brushwork while defining a more explicit system for when and how each treatment is applied.</p> -->
+      </section>
+      <section class="rp-section" id="system">
+        <p class="rp-label">SYSTEM</p>
+        <h2>Eight rules, one visual language<span>.</span></h2>
+        <p>The system uses IF/THEN statements to connect a structural feature to a specific transformation. Some rules apply across the alphabet, while others activate only when a particular feature exists. The following is a faithful paraphrase of my documented rule sheet; the images show final glyphs, not isolated intermediate steps.</p>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 01</p>
+            <h3>IF</h3>
+            <p>The typeface is regular Baskerville</p>
+            <h3>THEN</h3>
+            <p>Transform each letterform width value to 15 in.</p>
+          </div>
+          <figure>
+            <img src="images/project1/A.png" alt="Final Repose letter A" loading="lazy">
+            <figcaption>Final glyph example: A</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 02</p>
+            <h3>IF</h3>
+            <p>The letterform has no stroke</p>
+            <h3>THEN</h3>
+            <p>Add a black 1 pt stroke using Charcoal – Feather from the Artistic_ChalkCharcoalPencil brush pack.</p>
+          </div>
+          <figure>
+            <img src="images/project1/I.png" alt="Final Repose letter I" loading="lazy">
+            <figcaption>Final glyph example: I</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 03</p>
+            <h3>IF</h3>
+            <p>The letterform has a crossbar or curvilinear line</p>
+            <h3>THEN</h3>
+            <p>Replace it with calligraphic brush swirl 1, rotating it so the spiral begins where the replaced line would continue. If there are two curves, replace only the bottom curve. If the curve spans the full height, replace only the bottom half.</p>
+          </div>
+          <figure>
+            <img src="images/project1/O.png" alt="Final Repose letter O" loading="lazy">
+            <figcaption>Final glyph example: O</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 04</p>
+            <h3>IF</h3>
+            <p>The letterform has serifs</p>
+            <h3>THEN</h3>
+            <p>Remove the serifs.</p>
+          </div>
+          <figure>
+            <img src="images/project1/I.png" alt="Final Repose letter I" loading="lazy">
+            <figcaption>Final glyph example: I</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 05</p>
+            <h3>IF</h3>
+            <p>The letterform has an uninterrupted vertical stem</p>
+            <h3>THEN</h3>
+            <p>Cut 0.1684 in from its left side, move the piece down 0.1352 in and left five arrow-key clicks, then remove its fill.</p>
+          </div>
+          <figure>
+            <img src="images/project1/E.png" alt="Final Repose letter E" loading="lazy">
+            <figcaption>Final glyph example: E</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 06</p>
+            <h3>IF</h3>
+            <p>A diagonal runs from top left to bottom right</p>
+            <h3>THEN</h3>
+            <p>Add calligraphic brush stroke 2 to its left side, adjusting length and rotation to fit.</p>
+          </div>
+          <figure>
+            <img src="images/project1/X.png" alt="Final Repose letter X" loading="lazy">
+            <figcaption>Final glyph example: X</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 07</p>
+            <h3>IF</h3>
+            <p>The letterform has horizontal arms</p>
+            <h3>THEN</h3>
+            <p>Replace them with calligraphic brush stroke 3, adjusting length to fit the original arms.</p>
+          </div>
+          <figure>
+            <img src="images/project1/F.png" alt="Final Repose letter F" loading="lazy">
+            <figcaption>Final glyph example: F</figcaption>
+          </figure>
+        </article>
+        <article class="rp-rule">
+          <div>
+            <p class="rp-label">RULE 08</p>
+            <h3>IF</h3>
+            <p>Rule 5 was completed on the letterform</p>
+            <h3>THEN</h3>
+            <p>Use the bitmap to fill the split-off section.</p>
+          </div>
+          <figure>
+            <img src="images/project1/L.png" alt="Final Repose letter L" loading="lazy">
+            <figcaption>Final glyph example: L</figcaption>
+          </figure>
+        </article>
+        <a class="rp-button" href="images/project1/alpha-system.pdf">View original alphabet and rule sheet →</a>
+      </section>
+      <section class="rp-section" id="application">
+        <p class="rp-label">APPLICATION</p>
+        <h2>Rules can work together<span>.</span></h2>
+        <p>A single letter may satisfy several conditions. For example, E combines a split vertical stem, bitmap fill and brush-treated horizontal arms. O demonstrates the nested condition for a curve spanning the full letter height. X demonstrates the treatment of a descending diagonal.</p>
+        <div class="rp-grid">
+          <figure>
+            <img src="images/project1/E.png" alt="Repose E" loading="lazy">
+            <figcaption>E / Rules 5, 7 and 8</figcaption>
+          </figure>
+          <figure>
+            <img src="images/project1/O.png" alt="Repose O" loading="lazy">
+            <figcaption>O / Rule 3, full-height curve</figcaption>
+          </figure>
+          <figure>
+            <img src="images/project1/X.png" alt="Repose X" loading="lazy">
+            <figcaption>X / Rule 6, descending diagonal</figcaption>
+          </figure>
+        </div>
+        <div class="rp-callout">
+          Rule 8 depends on Rule 5. The bitmap treatment is not an independent decision: it requires a previously split stem.
+        </div>
+      </section>
+      <section class="rp-section" id="alphabet">
+        <p class="rp-label">ALPHABET</p>
+        <h2>The complete alphabet<span>.</span></h2>
+        <p>Explore all 26 uppercase letterforms. Select a character to inspect its texture and construction at a larger scale.</p>
+        <div class="rp-alphabet">
+          <button type="button" data-letter="A" aria-label="Enlarge letter A">
+            <img src="images/project1/A.png" alt="Repose letter A" loading="lazy">
+            <span>A</span></button>
+          <button type="button" data-letter="B" aria-label="Enlarge letter B">
+            <img src="images/project1/B.png" alt="Repose letter B" loading="lazy">
+            <span>B</span></button>
+          <button type="button" data-letter="C" aria-label="Enlarge letter C">
+            <img src="images/project1/C.png" alt="Repose letter C" loading="lazy">
+            <span>C</span></button>
+          <button type="button" data-letter="D" aria-label="Enlarge letter D">
+            <img src="images/project1/D.png" alt="Repose letter D" loading="lazy">
+            <span>D</span></button>
+          <button type="button" data-letter="E" aria-label="Enlarge letter E">
+            <img src="images/project1/E.png" alt="Repose letter E" loading="lazy">
+            <span>E</span></button>
+          <button type="button" data-letter="F" aria-label="Enlarge letter F">
+            <img src="images/project1/F.png" alt="Repose letter F" loading="lazy">
+            <span>F</span></button>
+          <button type="button" data-letter="G" aria-label="Enlarge letter G">
+            <img src="images/project1/G.png" alt="Repose letter G" loading="lazy">
+            <span>G</span></button>
+          <button type="button" data-letter="H" aria-label="Enlarge letter H">
+            <img src="images/project1/H.png" alt="Repose letter H" loading="lazy">
+            <span>H</span></button>
+          <button type="button" data-letter="I" aria-label="Enlarge letter I">
+            <img src="images/project1/I.png" alt="Repose letter I" loading="lazy">
+            <span>I</span></button>
+          <button type="button" data-letter="J" aria-label="Enlarge letter J">
+            <img src="images/project1/J.png" alt="Repose letter J" loading="lazy">
+            <span>J</span></button>
+          <button type="button" data-letter="K" aria-label="Enlarge letter K">
+            <img src="images/project1/K.png" alt="Repose letter K" loading="lazy">
+            <span>K</span></button>
+          <button type="button" data-letter="L" aria-label="Enlarge letter L">
+            <img src="images/project1/L.png" alt="Repose letter L" loading="lazy">
+            <span>L</span></button>
+          <button type="button" data-letter="M" aria-label="Enlarge letter M">
+            <img src="images/project1/M.png" alt="Repose letter M" loading="lazy">
+            <span>M</span></button>
+          <button type="button" data-letter="N" aria-label="Enlarge letter N">
+            <img src="images/project1/N.png" alt="Repose letter N" loading="lazy">
+            <span>N</span></button>
+          <button type="button" data-letter="O" aria-label="Enlarge letter O">
+            <img src="images/project1/O.png" alt="Repose letter O" loading="lazy">
+            <span>O</span></button>
+          <button type="button" data-letter="P" aria-label="Enlarge letter P">
+            <img src="images/project1/P.png" alt="Repose letter P" loading="lazy">
+            <span>P</span></button>
+          <button type="button" data-letter="Q" aria-label="Enlarge letter Q">
+            <img src="images/project1/Q.png" alt="Repose letter Q" loading="lazy">
+            <span>Q</span></button>
+          <button type="button" data-letter="R" aria-label="Enlarge letter R">
+            <img src="images/project1/R.png" alt="Repose letter R" loading="lazy">
+            <span>R</span></button>
+          <button type="button" data-letter="S" aria-label="Enlarge letter S">
+            <img src="images/project1/S.png" alt="Repose letter S" loading="lazy">
+            <span>S</span></button>
+          <button type="button" data-letter="T" aria-label="Enlarge letter T">
+            <img src="images/project1/T.png" alt="Repose letter T" loading="lazy">
+            <span>T</span></button>
+          <button type="button" data-letter="U" aria-label="Enlarge letter U">
+            <img src="images/project1/U.png" alt="Repose letter U" loading="lazy">
+            <span>U</span></button>
+          <button type="button" data-letter="V" aria-label="Enlarge letter V">
+            <img src="images/project1/V.png" alt="Repose letter V" loading="lazy">
+            <span>V</span></button>
+          <button type="button" data-letter="W" aria-label="Enlarge letter W">
+            <img src="images/project1/W.png" alt="Repose letter W" loading="lazy">
+            <span>W</span></button>
+          <button type="button" data-letter="X" aria-label="Enlarge letter X">
+            <img src="images/project1/X.png" alt="Repose letter X" loading="lazy">
+            <span>X</span></button>
+          <button type="button" data-letter="Y" aria-label="Enlarge letter Y">
+            <img src="images/project1/Y.png" alt="Repose letter Y" loading="lazy">
+            <span>Y</span></button>
+          <button type="button" data-letter="Z" aria-label="Enlarge letter Z">
+            <img src="images/project1/Z.png" alt="Repose letter Z" loading="lazy">
+            <span>Z</span></button>
+        </div>
+        <dialog id="rp-dialog">
+          <button type="button" id="rp-close" aria-label="Close letter preview">Close ×</button>
+          <img id="rp-preview" alt="">
+          <p id="rp-letter"></p>
+        </dialog>
+      </section>
+      <section class="rp-section" id="outcome">
+        <p class="rp-label">OUTCOME</p>
+        <h2>The final product<span>.</span></h2>
+        <p>The final poster brings the system together at three scales: the Repose title, the complete uppercase alphabet, and a continuous passage of text. It demonstrates how the recurring spirals, roughened edges, split stems, and brush strokes behave in a composition rather than in isolation.</p>
+        <figure class="rp-poster">
+          <img src="images/project1/poster.png" alt="Final Repose type specimen poster showing title, alphabet and passage of text" loading="lazy">
+          <figcaption>Final Repose poster.</figcaption>
+        </figure>
+      </section>
+      <section class="rp-section" id="reflection">
+        <p class="rp-label">REFLECTION</p>
+        <h2>Final thoughts<span>.</span></h2>
+        <p>Repose illustrates a tension between consistency and individuality. The rules establish a common visual vocabulary, while the anatomy of each letter determines which transformations are appropriate. The result is not a collection of identical forms, but a family of distinct characters connected by shared logic.</p>
+        <div class="rp-callout">
+          A rigid system does not have to produce a rigid aesthetic.
+        </div>
+      </section>
+      <a class="rp-next" href="project2.html">MSU Designathon →</a>
+    </main>
+    <footer class="rp-footer">
+      © Peyton Johnson
+    </footer>
+    <script>
+      (() => {
+        const fill = document.getElementById('rp-fill');
+
+        function update() {
+          const max = document.documentElement.scrollHeight - innerHeight;
+          fill.style.width = (max > 0 ? Math.min(100, Math.max(0, scrollY / max * 100)) : 0) + '%'
+        }
+
+        addEventListener('scroll', update, { passive: true });
+        addEventListener('resize', update);
+        addEventListener('load', update);
+        update();
+
+        const dialog = document.getElementById('rp-dialog');
+
+        document.querySelectorAll('.rp-alphabet button').forEach(b => b.addEventListener('click', () => {
+          const g = b.dataset.letter;
+          const im = document.getElementById('rp-preview');
+          im.src = 'images/project1/' + g + '.png';
+          im.alt = 'Repose letter ' + g;
+          document.getElementById('rp-letter').textContent = g;
+          dialog.showModal()
+        }));
+
+        document.getElementById('rp-close').addEventListener('click', () => dialog.close());
+      })();
+    </script>
+  </body>
+</html>

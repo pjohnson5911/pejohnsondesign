@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beyond the green dot — Peyton Johnson</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="teams-research.css">
+  </head>
+  <body class="case-study case-mint teams-research">
+    <nav class="navbar" aria-label="Main navigation"><a href="index.html" class="logo">PJ</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown"><a href="work.html" class="on">Work <span class="dropdown-arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="media.html">Media</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="tr-progress" aria-hidden="true">
+        <div id="tr-fill"></div>
+      </div>
+    </nav>
+    <main class="tr-main"><a class="tr-back" href="work.html">← Back to all work</a>
+      <header class="tr-hero">
+        <!-- <p class="tr-label">03 / RESEARCH &amp; EXPERIENCE ARCHITECTURE</p> -->
+        <h1>Digital<br><span>status signals.</span></h1>
+        <h2>Assessing the User Perceptions of Microsoft Teams Digital Status Signals in Workplace Communication</h2>
+        <p>An investigation into the effectiveness of digital systems designed to communicate human availability.</p>
+      </header>
+      <!-- <div class="tr-statuses" aria-label="Six Microsoft Teams status signals">
+        <div><span class="tr-avatar" aria-hidden="true"><i style="--status:#65bd54">✓</i></span><strong>Available</strong></div>
+        <div><span class="tr-avatar" aria-hidden="true"><i style="--status:#df414b"></i></span><strong>Busy</strong></div>
+        <div><span class="tr-avatar" aria-hidden="true"><i style="--status:#df414b">−</i></span><strong>Do not disturb</strong></div>
+        <div><span class="tr-avatar" aria-hidden="true"><i style="--status:#edb92c">◷</i></span><strong>Away / Be right back</strong></div>
+        <div><span class="tr-avatar" aria-hidden="true"><i style="--status:#999999">×</i></span><strong>Offline</strong></div>
+        <div><span class="tr-avatar" aria-hidden="true"><i style="--status:#c985d6">↶</i></span><strong>Out of office</strong></div>
+        <p class="tr-label">DO WE ALL SPEAK THE SAME LANGUAGE?</p>
+      </div> -->
+      <figure class="tr-status-image">
+
+  <img
+    src="images/project3/status-signals.png"
+    alt="Six Microsoft Teams status signals: Available,
+    Away, Busy, Do not disturb, Offline, and Out of office."
+  >
+
+  <figcaption>
+    Microsoft Teams digital status signals.
+  </figcaption>
+
+</figure>
+      <dl class="tr-details">
+        <div>
+          <dt>My role</dt>
+          <dd>Undergraduate researcher &amp; co-author</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>March – October 2026</dd>
+        </div>
+        <div>
+          <dt>Collaborator</dt>
+          <dd>Julia Bolash</dd>
+        </div>
+        <div>
+          <dt>Mentors</dt>
+          <dd>Casey McArdle, Ph.D. &amp; Imari Cheyne Tetu, Ph.D.</dd>
+        </div>
+        <div>
+          <dt>Disciplines</dt>
+          <dd>UX Research · HCI · Systems Thinking</dd>
+        </div>
+        <div>
+          <dt>Outcome</dt>
+          <dd>ACM conference publication &amp; presentation</dd>
+        </div>
+      </dl>
+      <div class="tr-stats">
+        <div><strong>21</strong>Participants</div>
+        <div><strong>6</strong>Status signals</div>
+        <div><strong>3</strong>Research phases</div>
+        <div><strong>3</strong>Finding themes</div>
+      </div>
+      <a class="tr-button" href="https://doi.org/10.1145/3772063.3841685">Read our published research ↗</a>
+      <nav class="tr-contents" aria-label="Case study contents"><a href="#overview">Overview</a><a href="#problem">Problem</a><a href="#role">My role</a><a href="#methods">Methodology</a><a href="#findings">Findings</a><a href="#scenario">Scenario</a><a href="#systems">Systems thinking</a><a href="#implications">Implications</a><a href="#outcomes">Publication</a><a href="#future">Future research</a><a href="#reflection">Reflection</a></nav>
+      <section class="tr-section" id="overview">
+        <p class="tr-label">01 / OVERVIEW</p>
+        <h2>Designing systems for human interaction<span>.</span></h2>
+        <p>Designers are constantly creating systems intended to make people's lives easier. We develop tools, establish conventions, and design interactions that aim to facilitate meaningful communication. But what happens when the systems we create introduce more ambiguity than clarity?</p>
+        <p>Alongside fellow undergraduate researcher Julia Bolash, I investigated how users interpret digital status signals in Microsoft Teams, how they interact with them, and how these indicators influence workplace communication.</p>
+        <div class="tr-callout">
+          <p class="tr-label">THE BIG QUESTION</p>
+          <h3>How effective are the digital systems we create to communicate something as inherently human as availability?</h3>
+        </div>
+      </section>
+      <section class="tr-section" id="problem">
+        <p class="tr-label">02 / THE PROBLEM</p>
+        <h2>Translating social cues into digital spaces<span>.</span></h2>
+        <div class="tr-grid">
+          <div class="tr-panel">
+            <!-- <div class="tr-door" aria-hidden="true">▯</div> -->
+            <h3>Physical workplace</h3>
+            <p>An open door, an empty desk, or an ongoing conversation can communicate availability.</p>
+          </div>
+          <div class="tr-panel">
+            <!-- <div class="tr-mini-status" aria-hidden="true">● <span>Available</span><br><b>⊖</b> <span>Do not disturb</span></div> -->
+            <h3>Digital workplace</h3>
+            <p>Availability is communicated through simplified visual indicators that users must interpret and act upon.</p>
+          </div>
+        </div>
+        <p>Previous research has examined privacy concerns and the use of Microsoft Teams in academic and professional settings. We identified an opportunity to investigate how its digital status signals are interpreted and acted upon.</p>
+      </section>
+      <section class="tr-section" id="role">
+        <p class="tr-label">03 / MY ROLE</p>
+        <h2>A collaborative research experience<span>.</span></h2>
+        <p>Julia and I worked together across every stage of the project, from identifying our research gap to presenting our findings. My contributions spanned research development, data collection, analysis, academic writing, and visual communication.</p>
+        <div class="tr-grid tr-colored">
+          <div>
+            <h3>Research development</h3>
+            <ul>
+              <li>Identifying the research gap</li>
+              <li>Literature review</li>
+              <li>Developing research questions</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Research execution</h3>
+            <ul>
+              <li>Survey design</li>
+              <li>Participant recruitment</li>
+              <li>Quantitative data analysis</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Research synthesis</h3>
+            <ul>
+              <li>Rainbow spreadsheets</li>
+              <li>Affinity mapping</li>
+              <li>Academic paper writing</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Research communication</h3>
+            <ul>
+              <li>Research poster design</li>
+              <li>Conference presentation design</li>
+              <li>Presenting our findings</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="tr-section" id="methods">
+        <p class="tr-label">04 / METHODOLOGY</p>
+        <h2>Understanding what users think, do, and expect<span>.</span></h2>
+        <p>We conducted a pilot survey study involving 21 Michigan State University participants, including faculty, staff, graduate students, and undergraduate students. The survey combined Likert-scale and short-answer questions across three phases.</p>
+        <div class="tr-panel tr-center">
+          <h3>21 participants</h3>
+          <p>One institutional workplace</p>
+          <div aria-hidden="true">↓</div>
+          <div class="tr-grid tr-three tr-colored">
+            <div>
+              <h3>01 / Definitions</h3>
+              <p>What does this symbol mean? Participants interpreted unlabeled status symbols.</p>
+            </div>
+            <div>
+              <h3>02 / Applications</h3>
+              <p>How do you interact with it? Participants reported their engagement with statuses.</p>
+            </div>
+            <div>
+              <h3>03 / Scenarios</h3>
+              <p>What would you do? Participants considered hypothetical communication situations.</p>
+            </div>
+          </div>
+          <div aria-hidden="true">↓</div>
+          <h3>Research synthesis</h3>
+          <p>Rainbow spreadsheets &amp; affinity mapping</p>
+        </div>
+        <p>We collaboratively analyzed quantitative responses and organized qualitative data to compare interpretations and identify recurring patterns.</p>
+        <div class="tr-grid">
+          <figure><a href="images/project3/rainbow-spreadsheet.png"><img src="images/project3/rainbow-spreadsheet.png" alt="Conference slide showing a color-coded spreadsheet of status interpretations" loading="lazy"></a>
+            <figcaption>Rainbow spreadsheets — original conference slide.</figcaption>
+          </figure>
+          <figure><a href="images/project3/affinity-map.png"><img src="images/project3/affinity-map.png" alt="Conference slide showing affinity mapping of responses to communication scenarios" loading="lazy"></a>
+            <figcaption>Affinity mapping — original conference slide.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="tr-section" id="findings">
+        <p class="tr-label">05 / FINDINGS</p>
+        <h2>Three perspectives on availability<span>.</span></h2>
+        <h3>01 / Perceived Accuracy</h3>
+        <p>Participants demonstrated little consensus around the meanings of common status signals and reported relatively low engagement with the system. They were uncertain whether others maintained accurate statuses or shared their interpretations.</p>
+        <div class="tr-panel">
+          <p class="tr-label">SELF-REPORTED ENGAGEMENT</p>
+          <div class="tr-metric"><strong>60%</strong> Almost never update their own status
+            <div class="tr-track" aria-hidden="true"><span style="--value:60%"></span></div>
+          </div>
+          <div class="tr-metric"><strong>40%</strong> Almost never notice their own status
+            <div class="tr-track" aria-hidden="true"><span style="--value:40%"></span></div>
+          </div>
+          <div class="tr-metric"><strong>60%</strong> Almost never check others’ statuses before messaging
+            <div class="tr-track" aria-hidden="true"><span style="--value:60%"></span></div>
+          </div>
+          <p class="tr-caption">Source: SIGDOC presentation, slide 8.</p>
+        </div>
+        <blockquote>The presence of information does not guarantee its reliability.</blockquote>
+        <h3>02 / Perceived Severity</h3>
+        <p>Participants perceive certain statuses as indicative of stronger degrees of unavailability</p>
+        <div class="tr-panel">
+          <h3>Receiving messages</h3>
+          <div class="tr-severity-table tr-receiving">
+            <table>
+              <caption><strong>Table 1:</strong> When my status is set to _____, it means...</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Status</th>
+                  <th scope="col">It's okay to message me.</th>
+                  <th scope="col">Please do not message me.</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Busy</th>
+                  <td>95%</td>
+                  <td>5%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Do not disturb</th>
+                  <td>35%</td>
+                  <td>65%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Away / Be right back</th>
+                  <td>100%</td>
+                  <td>0%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Offline</th>
+                  <td>85%</td>
+                  <td>15%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Out of office</th>
+                  <td>75%</td>
+                  <td>25%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tr-panel">
+          <h3>Responding to messages</h3>
+          <div class="tr-severity-table tr-responding">
+            <table>
+              <caption><strong>Table 2:</strong> I will still respond to non-urgent messages when my status is set to _____. Select all that apply.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Status</th>
+                  <th scope="col">Would still respond to non-urgent messages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Busy</th>
+                  <td>50%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Do not disturb</th>
+                  <td>20%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Away / Be right back</th>
+                  <td>50%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Offline</th>
+                  <td>35%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Out of office</th>
+                  <td>15%</td>
+                </tr>
+                <tr>
+                  <th scope="row">None of the above</th>
+                  <td>40%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="tr-caption">Source: research poster, Perceived Severity tables.</p>
+        <blockquote>Participants differentiate between the acceptability of receiving a message and the expectation to respond to it .</blockquote>
+        <h3>03 / Perceived Norms</h3>
+        <p>Participants considered message urgency, recipient authority, and perceived status severity. They generally indicated that they would still send urgent messages, despite greater hesitation when contacting someone in a position of authority or displaying a more severe status.</p>
+        <div class="tr-grid tr-three tr-colored">
+          <div>
+            <h3>Urgency</h3>
+            How important is the message?
+          </div>
+          <div>
+            <h3>Authority</h3>
+            Who am I contacting?
+          </div>
+          <div>
+            <h3>Severity</h3>
+            How unavailable are they?
+          </div>
+        </div>
+        <!-- <div class="tr-callout tr-center">
+          <h3>↓ Communication decision</h3>
+          A negotiation between social context and digital information.
+        </div> -->
+        <figure class="tr-rainbow-spreadsheet">
+  <img
+    src="images/project3/affinitymap.png"
+    alt="Rainbow spreadsheet used to categorize and analyze qualitative survey responses."
+    loading="lazy"
+  >
+
+  <figcaption>
+    Rainbow spreadsheet used to identify patterns in
+    participants' interpretations of digital status signals.
+  </figcaption>
+</figure>
+        <blockquote>Participants would still send an urgent message regardless of the recipient’s Teams status, implying that users don’t follow statuses as a rule.</blockquote>
+      </section>
+      <!-- <section class="tr-section" id="scenario">
+        <p class="tr-label">06 / STEP INTO OUR RESEARCH</p>
+        <h2>What would you do<span>?</span></h2>
+        <div class="tr-panel">
+          <div class="tr-person"><span class="tr-avatar" aria-hidden="true"><i style="--status:#df414b">−</i></span>
+            <div><strong>Professor / Supervisor</strong><br><span class="tr-coral">Do not disturb</span></div>
+          </div>
+          <form id="tr-scenario">
+            <fieldset>
+              <legend>You need feedback from your professor or supervisor on a decision within the next hour. Their Teams status is set to Do not disturb.</legend>
+              <label class="tr-option"><input type="radio" name="response" value="0" required> Message them anyway.</label>
+              <label class="tr-option"><input type="radio" name="response" value="1" required> Message them and acknowledge their status.</label>
+              <label class="tr-option"><input type="radio" name="response" value="2" required> Message them and explain the urgency.</label>
+              <label class="tr-option"><input type="radio" name="response" value="3" required> Contact them through another platform.</label>
+              <label class="tr-option"><input type="radio" name="response" value="4" required> Ask someone else for help.</label>
+              <label class="tr-option"><input type="radio" name="response" value="5" required> Wait until they become available.</label>
+            </fieldset>
+            <button class="tr-button" type="submit">See what our research found →</button>
+            <div id="tr-result" class="tr-callout" hidden tabindex="-1">
+              <h3>It's not quite that simple.</h3>
+              <p>Participants generally indicated that they would send urgent messages, but also expressed hesitation and considered alternative approaches. There is no single correct answer.</p>
+              <button type="reset" class="tr-button">Try again</button>
+            </div>
+          </form>
+          <p class="tr-caption">Educational adaptation of a research scenario. No visitor responses are collected or stored.</p>
+        </div>
+      </section>
+      <section class="tr-section" id="systems"> -->
+        <p class="tr-label">06 / SYSTEMS THINKING</p>
+        <h2>When a system becomes part of the problem<span>.</span></h2>
+        <p>A system can function technically while still failing to effectively support the people who interact with it. Status signals depend on shared meanings, accurate updates, and trust that others will interpret and respect them.</p>
+        <div class="tr-panel">
+          <p class="tr-label">A POTENTIAL FEEDBACK LOOP</p>
+          <ol class="tr-cycle">
+            <li>Inconsistent status updates</li>
+            <li>Reduced trust in accuracy</li>
+            <li>Less reliance on statuses</li>
+            <li>Less incentive to update</li>
+          </ol>
+          <!-- <p class="tr-center">↻ Potential decline in system effectiveness</p> -->
+          <!-- <p class="tr-caption">Conceptual interpretation of the findings, not a causal relationship established by the study.</p> -->
+        </div>
+      </section>
+      <!-- <section class="tr-section" id="implications">
+        <p class="tr-label">07 / DESIGN IMPLICATIONS</p>
+        <h2>Designing beyond good intentions<span>.</span></h2>
+        <p>Rather than immediately proposing another system, our findings encourage designers to evaluate the assumptions underlying existing ones.</p>
+        <ol class="tr-opportunities">
+          <li><strong>Establish shared meanings.</strong> Could onboarding or clearer definitions reduce ambiguity?</li>
+          <li><strong>Reduce participation effort.</strong> How might availability be communicated without constant manual updates?</li>
+          <li><strong>Recognize communication needs.</strong> Could a system distinguish receiving a message from being available to respond?</li>
+          <li><strong>Accommodate context.</strong> Could customizable definitions reflect individual and workplace norms?</li>
+          <li><strong>Question necessity.</strong> Does the system meaningfully improve communication, and under what conditions?</li>
+        </ol>
+        <-- <p class="tr-caption">Research opportunities, not validated design solutions.</p> --\>
+      </section>
+      <section class="tr-section" id="outcomes">
+        <p class="tr-label">08 / RESEARCH OUTCOMES</p>
+        <h2>Publication<span>.</span></h2>
+        <p>Our collaborative research culminated in an academic paper, a research poster, and a conference presentation.</p>
+        <div class="tr-publication">
+          <p class="tr-label">ACM PUBLICATION / OCTOBER 2026</p>
+          <h3>Assessing the User Perceptions of Microsoft Teams Digital Status Signals in Workplace Communication</h3>
+          <p>Peyton Johnson &amp; Julia Bolash</p>
+          <p>44th ACM International Conference on Design of Communication (SIGDOC ’26)</p>
+          <a class="tr-button" href="https://doi.org/10.1145/3772063.3841685">View publication →</a> <a class="tr-button" href="documents/digital-status-signals-paper.pdf">View paper PDF →</a>
+        </div>
+        <div class="tr-grid">
+          <figure><a href="images/project3/research-poster.png"><img src="images/project3/research-poster.png" alt="Full research poster with introduction, methodology, findings, implications and future directions" loading="lazy"></a>
+            <figcaption>Research poster — select to enlarge.</figcaption>
+          </figure>
+          <figure><a href="documents/sigdoc-presentation.pdf"><img src="images/project3/presentation-cover.png" alt="Title slide of our SIGDOC conference presentation" loading="lazy"></a>
+            <figcaption>Conference presentation — select to view PDF.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="tr-section" id="future">
+        <p class="tr-label">9 / LOOKING FORWARD</p>
+        <h2>Research as an iterative process<span>.</span></h2>
+        <p>Our pilot study offers an initial understanding of status signaling in one institutional context. The small sample and reliance on self-reported behaviors limit generalizability.</p>
+        <div class="tr-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Current study</th>
+                <th scope="col">Future research</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>21 participants</td>
+                <td>Larger, more diverse samples</td>
+              </tr>
+              <tr>
+                <td>One academic workplace</td>
+                <td>Multiple workplace environments</td>
+              </tr>
+              <tr>
+                <td>Self-reported behaviors</td>
+                <td>Ethnographic and diary studies</td>
+              </tr>
+              <tr>
+                <td>Existing status definitions</td>
+                <td>Prescribed vs. customizable definitions</td>
+              </tr>
+              <tr>
+                <td>Existing communication conventions</td>
+                <td>Onboarding and shared norms</td>
+              </tr>
+              <tr>
+                <td>Evaluation of an existing system</td>
+                <td>Iterative development and evaluation</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section> -->
+      <section class="tr-section" id="implications">
+
+  <p class="tr-label">07 / DESIGN IMPLICATIONS</p>
+
+  <h2>Designing beyond good intentions<span>.</span></h2>
+
+  <p>
+    Microsoft Teams attempts to digitally systematize the
+    communication of availability through status signals.
+    However, our initial research findings suggest that
+    the current system is not effective in helping users
+    reliably communicate and interpret availability.
+  </p>
+
+  <h3>Research implications</h3>
+
+  <ol class="tr-implications">
+
+    <li>
+      <strong>Low confidence in accuracy and reliability.</strong>
+      Users have little confidence that Microsoft Teams
+      statuses accurately reflect others' availability.
+    </li>
+
+    <li>
+      <strong>A lack of shared meanings and norms.</strong>
+      Digital status signals lack consistent norms of use
+      and agreed-upon meanings, creating ambiguity in
+      workplace communication.
+    </li>
+
+    <li>
+      <strong>Additional effort with uncertain benefits.</strong>
+      Individuals may neglect to maintain an updated status
+      because it requires additional effort and will not
+      necessarily be considered by others.
+    </li>
+
+  </ol>
+
+  <div class="tr-callout">
+    <h3>A system with good intentions isn't necessarily
+      an effective system.</h3>
+
+    Our findings open new questions about how designers
+    can better facilitate the communication of availability
+    in digital workplaces.
+  </div>
+      <section class="tr-section" id="reflection">
+        <p class="tr-label">11 / PERSONAL REFLECTION</p>
+        <h2>Not every problem needs another system<span>.</span></h2>
+        <p>Designers love creating systems. We want to make things easier, facilitate interactions, and foster meaningful communication. But are all the systems we create good? Are they even necessary?</p>
+        <p>During this project, we examined a system designed to emulate how people communicate their availability while working in a digital space. Although Microsoft Teams' digital status signals were created with good intentions, our research revealed significant ambiguity surrounding their meanings, as well as relatively low levels of engagement with the system itself.</p>
+        <p>What interested me most was the disconnect between the intention behind the system and its effectiveness in practice. A system designed to facilitate communication can only do so if people understand it, trust it, and find enough value in using it.</p>
+        <p>This experience encouraged me to think more critically about the systems we create as designers. Rather than assuming that introducing a system will improve an experience, we should first consider whether that system meaningfully supports the people it was designed for.</p>
+        <div class="tr-final">Sometimes, designing a better experience begins not with asking what we can create, <span>but with questioning what needs to exist in the first place.</span></div>
+      </section>
+      <!-- <a class="tr-next" href="project4.html">
+      <div>
+        <p class="tr-label">UP NEXT / 04</p>
+        <h2>Next project.</h2>
+      </div>
+      <span aria-hidden="true">→</span></a> -->
+    </main>
+    <footer class="tr-footer"><span>© Peyton Johnson</span><span>Made with curiosity ♡</span></footer>
+    <script src="script.js"></script>
+    <script>(() => {
+      const fill=document.getElementById('tr-fill');
+      const update=()=>{
+        const max=document.documentElement.scrollHeight-innerHeight;
+        fill.style.width=(max>0?Math.min(100,Math.max(0,scrollY/max*100)):0)+'%';
+      };
+      addEventListener('scroll',update,{passive:true});
+      addEventListener('resize',update);
+      addEventListener('load',update);
+      update();
+      const form=document.getElementById('tr-scenario'),result=document.getElementById('tr-result');
+      form.addEventListener('submit',e=>{
+        e.preventDefault();
+        result.hidden=false;
+        result.focus();
+      });
+      form.addEventListener('reset',()=>{
+        result.hidden=true;
+        form.querySelector('input').focus();
+      });
+    })();</script>
+  </body>
+</html>

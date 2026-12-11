@@ -30,12 +30,12 @@ const tourSteps = [
     "target": "null"
   },
   {
-    "text": "Welcome to my creative toolbox! I love exploring the intersection of design, research, and technology.",
+    "text": "Welcome to my creative toolbox! I love exploring the intersection of design, research, and leadership.",
     "button": "Tell me more!",
     "target": "#home-skills"
   },
   {
-    "text": "I enjoy making digital experiences more intuitive, building visual identities, and experimenting with different creative mediums.",
+    "text": "I enjoy making digital experiences more intuitive, building visual identities, and helping others learn more about design.",
     "button": "What's next?",
     "target": "#home-skills"
   },
@@ -243,3 +243,158 @@ if (
   });
 
 }
+
+
+
+/* ========================================
+   WORK PAGE PROJECT FILTERS
+   ======================================== */
+
+(() => {
+
+  const filters =
+    document.querySelectorAll(".filter-btn");
+
+  const projects =
+    document.querySelectorAll(".work-project");
+
+  const emptyMessage =
+    document.getElementById("work-empty");
+
+  filters.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      const selected = button.dataset.filter;
+
+      // Update the selected button
+
+      filters.forEach(filter => {
+        filter.classList.remove("active");
+        filter.setAttribute("aria-pressed", "false");
+      });
+
+      button.classList.add("active");
+      button.setAttribute("aria-pressed", "true");
+
+
+      // Show matching projects
+
+      let visibleProjects = 0;
+
+      projects.forEach(project => {
+
+        const categories =
+          project.dataset.category.split(" ");
+
+        const matches =
+          selected === "all" ||
+          categories.includes(selected);
+
+        project.hidden = !matches;
+
+        if (matches) {
+          visibleProjects++;
+        }
+
+      });
+
+      if (emptyMessage) {
+        emptyMessage.hidden = visibleProjects !== 0;
+      }
+
+    });
+
+  });
+
+})();
+
+
+/* ========================================
+   CASE STUDY SCROLL PROGRESS
+   ======================================== */
+
+(() => {
+
+  const progressBar =
+    document.querySelector(".case-progress-fill");
+
+  if (!progressBar) return;
+
+  function updateProgress() {
+
+    const scrollTop = window.scrollY;
+
+    const scrollHeight =
+      document.documentElement.scrollHeight
+      - window.innerHeight;
+
+    const progress = scrollHeight > 0
+      ? Math.min(100, Math.max(0,
+          (scrollTop / scrollHeight) * 100))
+      : 0;
+
+    progressBar.style.width = progress + "%";
+
+  }
+
+  window.addEventListener("scroll", updateProgress);
+  window.addEventListener("resize", updateProgress);
+  window.addEventListener("load", updateProgress);
+
+  updateProgress();
+
+})();
+
+
+/* ========================================
+   CONTACT PAGE — COPY EMAIL
+   ======================================== */
+
+(() => {
+
+  const copyButton =
+    document.getElementById("copy-email");
+
+  const emailElement =
+    document.getElementById("contact-email");
+
+  const feedback =
+    document.getElementById("copy-feedback");
+
+  if (!copyButton || !emailElement || !feedback) {
+    return;
+  }
+
+  let resetTimer;
+
+  copyButton.addEventListener("click", async () => {
+
+    const email = emailElement.textContent.trim();
+
+    clearTimeout(resetTimer);
+
+    try {
+
+      await navigator.clipboard.writeText(email);
+
+      copyButton.textContent = "Copied! ✓";
+      feedback.textContent = "Email copied to clipboard.";
+
+    } catch (error) {
+
+      feedback.textContent =
+        "Unable to copy. Please select the email manually.";
+
+    }
+
+    resetTimer = setTimeout(() => {
+
+      copyButton.textContent = "Copy email address";
+      feedback.textContent = "";
+
+    }, 3000);
+
+  });
+
+})();

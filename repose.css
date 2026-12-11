@@ -1,0 +1,488 @@
+
+/* ========================================
+   REPOSE — COLOR VARIABLES & BASE STYLING
+======================================== */
+
+.repose {
+  --rp-accent: #eee9df;
+  --rp-bg: #1e1e1e;
+  --rp-line: #444;
+  --rp-text: #d0d0d0;
+  --project-accent: var(--rp-accent);
+
+  background: var(--rp-bg);
+  color: #fff;
+}
+
+.repose * {
+  box-sizing: border-box;
+}
+
+
+/* ========================================
+   NAVIGATION & READING PROGRESS BAR
+======================================== */
+
+.repose .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.repose .rp-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #444;
+  pointer-events: none;
+}
+
+.repose #rp-fill {
+  height: 100%;
+  width: 0;
+  background: var(--rp-accent);
+}
+
+
+/* ========================================
+   MAIN PAGE LAYOUT
+======================================== */
+
+.repose .rp-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px clamp(20px, 6vw, 80px) 70px;
+}
+
+.repose .rp-back,
+.repose .rp-button {
+  color: var(--rp-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+
+/* ========================================
+   HERO SECTION & TYPOGRAPHY
+======================================== */
+
+.repose .rp-hero {
+  display: block;
+  max-width: none;
+  margin: 35px 0;
+  padding: 0;
+  border: 0;
+}
+
+.repose .rp-label {
+  font-size: .75rem;
+  letter-spacing: .12em;
+  color: #bcb5aa;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.repose .rp-hero h1 {
+  font-size: clamp(3.5rem, 10vw, 8rem);
+  line-height: 1;
+  margin: 0 0 16px;
+  letter-spacing: -.06em;
+  color: #fff;
+}
+
+.repose .rp-hero h2 {
+  font-size: clamp(1.5rem, 4vw, 2.6rem);
+  text-transform: none;
+  color: #fff;
+  margin: 0 0 16px;
+}
+
+.repose .rp-hero h1 span,
+.repose .rp-section h2 span {
+  color: var(--rp-accent);
+}
+
+.repose .rp-main p:not(.rp-label) {
+  color: var(--rp-text);
+  line-height: 1.75;
+  max-width: 780px;
+  margin: 0 0 20px;
+}
+
+
+/* ========================================
+   REPOSE LETTERFORM WORDMARK
+======================================== */
+
+.repose .rp-word {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 3px;
+  background: #fff;
+  padding: clamp(10px, 3vw, 30px);
+  border-radius: 16px;
+  margin: 30px 0;
+}
+
+.repose .rp-word img {
+  width: 100%;
+  display: block;
+}
+
+
+/* ========================================
+   PROJECT DETAILS & STATISTICS
+======================================== */
+
+.repose .rp-details,
+.repose .rp-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.repose .rp-details dt {
+  font-size: .75rem;
+  color: #bcb5aa;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.repose .rp-details dd {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.repose .rp-stats {
+  background: var(--rp-accent);
+  color: var(--rp-bg);
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.repose .rp-stats strong {
+  display: block;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+}
+
+
+/* ========================================
+   CASE STUDY TABLE OF CONTENTS
+======================================== */
+
+.repose .rp-contents {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 20px 0 35px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  max-width: none;
+  height: auto;
+}
+
+.repose .rp-contents a {
+  border: 1px solid #777;
+  border-radius: 30px;
+  padding: 8px 14px;
+  color: #fff;
+  text-decoration: none;
+  font-size: .85rem;
+}
+
+
+/* ========================================
+   CASE STUDY SECTIONS
+======================================== */
+
+.repose .rp-section {
+  display: block;
+  width: 100%;
+  padding: clamp(40px, 6vw, 75px) 0;
+  border: 0;
+  border-top: 1px solid var(--rp-line);
+  scroll-margin-top: 110px;
+}
+
+.repose .rp-section > h2 {
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  text-transform: none;
+  color: #fff;
+  margin: 0 0 24px;
+}
+
+.repose .rp-section > h2::before {
+  content: none;
+  display: none;
+}
+
+
+/* ========================================
+   CALLOUTS & FEATURED TEXT
+======================================== */
+
+.repose .rp-callout {
+  font-size: clamp(1.3rem, 3vw, 2.2rem);
+  line-height: 1.4;
+  border-left: 4px solid var(--rp-accent);
+  padding: 24px;
+  background: #292929;
+  margin: 28px 0;
+  color: var(--rp-accent);
+}
+
+
+/* ========================================
+   IMAGES & CAPTIONS
+======================================== */
+
+.repose figure {
+  margin: 24px 0;
+  min-width: 0;
+}
+
+.repose figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.repose figcaption {
+  font-size: .85rem;
+  line-height: 1.5;
+  color: #bcb5aa;
+  margin-top: 10px;
+}
+
+
+/* ========================================
+   DESIGN EXPLORATION IMAGE GRID
+======================================== */
+
+.repose .rp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.repose .rp-grid img {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   IF / THEN TYPEFACE DESIGN RULES
+======================================== */
+
+.repose .rp-rule {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .55fr);
+  gap: 24px;
+  align-items: center;
+  background: #292929;
+  border: 1px solid #444;
+  border-radius: 16px;
+  padding: clamp(18px, 4vw, 32px);
+  margin: 18px 0;
+}
+
+.repose .rp-rule h3 {
+  font-size: .85rem;
+  letter-spacing: .12em;
+  color: var(--rp-accent);
+  margin: 12px 0 5px;
+}
+
+.repose .rp-rule figure {
+  margin: 0;
+}
+
+
+/* ========================================
+   INTERACTIVE ALPHABET GRID
+======================================== */
+
+.repose .rp-alphabet {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.repose .rp-alphabet button {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 0;
+  border-radius: 10px;
+  background: #fff;
+  color: #1e1e1e;
+  cursor: pointer;
+  font: inherit;
+}
+
+.repose .rp-alphabet img {
+  width: 100%;
+  display: block;
+}
+
+.repose .rp-alphabet span {
+  display: block;
+  padding: 6px;
+}
+
+
+/* ========================================
+   LETTERFORM POP-UP DIALOG
+======================================== */
+
+.repose #rp-dialog {
+  width: min(90vw, 550px);
+  max-height: 90vh;
+  background: #fff;
+  color: #1e1e1e;
+  border: 0;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.repose #rp-dialog::backdrop {
+  background: #000b;
+}
+
+.repose #rp-dialog img {
+  display: block;
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+}
+
+.repose #rp-dialog p {
+  color: #1e1e1e;
+  text-align: center;
+}
+
+.repose #rp-close {
+  font: inherit;
+  padding: 8px;
+  cursor: pointer;
+}
+
+
+/* ========================================
+   FINAL TYPEFACE POSTER
+======================================== */
+
+.repose .rp-poster {
+  max-width: 760px;
+  margin: 30px auto;
+}
+
+
+/* ========================================
+   NEXT PROJECT LINK
+======================================== */
+
+.repose .rp-next {
+  display: block;
+  background: var(--rp-accent);
+  color: #1e1e1e;
+  padding: 30px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.repose .rp-footer {
+  display: block;
+  padding: 24px;
+  text-align: center;
+}
+
+
+/* ========================================
+   ACCESSIBILITY & KEYBOARD FOCUS
+======================================== */
+
+.repose a:focus-visible,
+.repose button:focus-visible {
+  outline: 3px solid #c2e9d3;
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   RESPONSIVE STYLING — TABLETS
+======================================== */
+
+@media (max-width: 750px) {
+
+  .repose .rp-details,
+  .repose .rp-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .repose .rp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .repose .rp-alphabet {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .repose .rp-rule {
+    grid-template-columns: 1fr;
+  }
+
+  .repose .rp-rule figure {
+    max-width: 260px;
+  }
+
+}
+
+
+/* ========================================
+   RESPONSIVE STYLING — SMALL SCREENS
+======================================== */
+
+@media (max-width: 420px) {
+
+  .repose .rp-alphabet {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+/* ========================================
+   ACCESSIBILITY — REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .repose *,
+  .repose *::before,
+  .repose *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}
